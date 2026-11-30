@@ -797,7 +797,16 @@
     "image_folder": "prox-kvacilo-setovi-lamela-i-opruga",
     "brand": "prox",
     "is_new": false,
-    "images": [],
+    "images": [
+      "/images/dijelovi/prox-kvacilo-setovi-lamela-i-opruga/IMG_01.jpg",
+      "/images/dijelovi/prox-kvacilo-setovi-lamela-i-opruga/IMG_012.jpg",
+      "/images/dijelovi/prox-kvacilo-setovi-lamela-i-opruga/IMG_013.jpg",
+      "/images/dijelovi/prox-kvacilo-setovi-lamela-i-opruga/IMG_014.jpg",
+      "/images/dijelovi/prox-kvacilo-setovi-lamela-i-opruga/IMG_015.jpg",
+      "/images/dijelovi/prox-kvacilo-setovi-lamela-i-opruga/IMG_016.jpg",
+      "/images/dijelovi/prox-kvacilo-setovi-lamela-i-opruga/IMG_017.jpg",
+      "/images/dijelovi/prox-kvacilo-setovi-lamela-i-opruga/IMG_018.jpg"
+    ],
     "specs": {
       "Sadržaj": "tarne lamele, čelične lamele, opruge",
       "Opruge": "oko 10 % tvrđe od serijskih",
@@ -817,7 +826,12 @@
     "image_folder": "pro-x-sajle-gasa-i-kocnice",
     "brand": "prox",
     "is_new": false,
-    "images": [],
+    "images": [
+      "/images/dijelovi/pro-x-sajle-gasa-i-kocnice/IMG_01.jpg",
+      "/images/dijelovi/pro-x-sajle-gasa-i-kocnice/IMG_011.jpg",
+      "/images/dijelovi/pro-x-sajle-gasa-i-kocnice/IMG_012.jpg",
+      "/images/dijelovi/pro-x-sajle-gasa-i-kocnice/IMG_013.jpg"
+    ],
     "specs": {
       "Kompatibilnost": "Cestovni i offroad motocikli svih marki — prema modelu i godištu",
       "Dostupnost": "pošaljite upit s modelom i godištem motora"
@@ -853,7 +867,13 @@
     "image_folder": "pro-x-semeringi-i-lezajevi",
     "brand": "prox",
     "is_new": false,
-    "images": [],
+    "images": [
+      "/images/dijelovi/pro-x-semeringi-i-lezajevi/IMG_01.jpg",
+      "/images/dijelovi/pro-x-semeringi-i-lezajevi/IMG_011.jpg",
+      "/images/dijelovi/pro-x-semeringi-i-lezajevi/IMG_012.jpg",
+      "/images/dijelovi/pro-x-semeringi-i-lezajevi/IMG_013.jpg",
+      "/images/dijelovi/pro-x-semeringi-i-lezajevi/IMG_014.jpg"
+    ],
     "specs": {
       "Kompatibilnost": "Cestovni i offroad motocikli svih marki — prema modelu i godištu",
       "Dostupnost": "pošaljite upit s modelom i godištem motora"
@@ -964,7 +984,12 @@
     "image_folder": "prox-ventili-i-opruge-ventila",
     "brand": "prox",
     "is_new": false,
-    "images": [],
+    "images": [
+      "/images/dijelovi/prox-ventili-i-opruge-ventila/IMG_01.jpg",
+      "/images/dijelovi/prox-ventili-i-opruge-ventila/IMG_02.jpg",
+      "/images/dijelovi/prox-ventili-i-opruge-ventila/IMG_03.jpg",
+      "/images/dijelovi/prox-ventili-i-opruge-ventila/IMG_04.jpg"
+    ],
     "specs": {
       "Sadržaj": "set čeličnih usisnih ili ispušnih ventila + opruge",
       "Ventili": "čelični, nitrirani (tvrda, glatka površina)",
@@ -1044,7 +1069,11 @@
     "image_folder": "pro-x-uljni-filteri",
     "brand": "prox",
     "is_new": false,
-    "images": [],
+    "images": [
+      "/images/dijelovi/pro-x-uljni-filteri/IMG_01.jpg",
+      "/images/dijelovi/pro-x-uljni-filteri/IMG_02.jpg",
+      "/images/dijelovi/pro-x-uljni-filteri/IMG_03.jpg"
+    ],
     "specs": {
       "Kompatibilnost": "Cestovni i offroad motocikli svih marki — prema modelu i godištu",
       "Dostupnost": "pošaljite upit s modelom i godištem motora"
@@ -1514,7 +1543,13 @@
     "image_folder": "pro-x-lancanici",
     "brand": "prox",
     "is_new": false,
-    "images": [],
+    "images": [
+      "/images/dijelovi/pro-x-lancanici/IMG_01.jpg",
+      "/images/dijelovi/pro-x-lancanici/IMG_012.jpg",
+      "/images/dijelovi/pro-x-lancanici/IMG_013.jpg",
+      "/images/dijelovi/pro-x-lancanici/IMG_014.jpg",
+      "/images/dijelovi/pro-x-lancanici/IMG_015.jpg"
+    ],
     "specs": {
       "Kompatibilnost": "Cestovni i offroad motocikli svih marki — prema modelu i godištu",
       "Dostupnost": "pošaljite upit s modelom i godištem motora"
@@ -1641,7 +1676,11 @@
     "image_folder": "pro-x-kocioni-diskovi",
     "brand": "prox",
     "is_new": false,
-    "images": [],
+    "images": [
+      "/images/dijelovi/pro-x-kocioni-diskovi/IMG_01.jpg",
+      "/images/dijelovi/pro-x-kocioni-diskovi/IMG_012.jpg",
+      "/images/dijelovi/pro-x-kocioni-diskovi/IMG_013.jpg"
+    ],
     "specs": {
       "Kompatibilnost": "Cestovni i offroad motocikli svih marki — prema modelu i godištu",
       "Dostupnost": "pošaljite upit s modelom i godištem motora"
@@ -1659,7 +1698,13 @@
     "image_folder": "pro-x-kocione-plocice",
     "brand": "prox",
     "is_new": false,
-    "images": [],
+    "images": [
+      "/images/dijelovi/pro-x-kocione-plocice/IMG_01.jpg",
+      "/images/dijelovi/pro-x-kocione-plocice/IMG_012.jpg",
+      "/images/dijelovi/pro-x-kocione-plocice/IMG_013.jpg",
+      "/images/dijelovi/pro-x-kocione-plocice/IMG_014.jpg",
+      "/images/dijelovi/pro-x-kocione-plocice/IMG_015.jpg"
+    ],
     "specs": {
       "Kompatibilnost": "Cestovni i offroad motocikli svih marki — prema modelu i godištu",
       "Dostupnost": "pošaljite upit s modelom i godištem motora"
@@ -1861,7 +1906,11 @@
     "image_folder": "regleri-napona",
     "brand": "",
     "is_new": false,
-    "images": [],
+    "images": [
+      "/images/dijelovi/regleri-napona/IMG_01.jpg",
+      "/images/dijelovi/regleri-napona/IMG_02.jpg",
+      "/images/dijelovi/regleri-napona/IMG_03.jpg"
+    ],
     "specs": {
       "Kompatibilnost": "Cestovni i offroad motocikli svih marki — prema modelu i godištu",
       "Dostupnost": "pošaljite upit s modelom i godištem motora"
