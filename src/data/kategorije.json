@@ -12,12 +12,16 @@
     },
     {
       "naziv": "Dresovi",
-      "opis": "Dresovi, hlače i rukavice",
+      "opis": "Dresovi i hlače",
       "skupine": [
         "Dresovi",
-        "Hlače",
-        "Rukavice"
+        "Hlače"
       ]
+    },
+    {
+      "naziv": "Rukavice",
+      "opis": "Motocross i enduro rukavice",
+      "skupine": []
     },
     {
       "naziv": "Čizme",
@@ -26,7 +30,7 @@
     },
     {
       "naziv": "Zaštitna oprema",
-      "opis": "Štitnici prsa, koljena i laktova",
+      "opis": "Štitnici prsa, ortoze i štitnici koljena, laktova, zaštitne jakne",
       "skupine": [
         "Štitnici prsa",
         "Štitnici koljena",

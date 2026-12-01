@@ -96,7 +96,7 @@
   },
   {
     "id": 21,
-    "name": "UFO offroad kacige",
+    "name": "UFO kacige — kolekcija",
     "category": "Oprema",
     "subcategory": "Kacige",
     "price": "Cijena na upit",
@@ -122,12 +122,12 @@
   },
   {
     "id": 22,
-    "name": "JUST1 offroad kacige",
+    "name": "J18-F",
     "category": "Oprema",
     "subcategory": "Kacige",
     "price": "Cijena na upit",
     "akcijska_cijena": "",
-    "description": "Offroad kacige talijanskog proizvođača JUST1 — od rekreativnih do natjecateljskih modela. Modeli i veličine na upit.",
+    "description": "Offroad kaciga JUST1 J18-F s ljuskom od kompozitnih vlakana — lagana i čvrsta kaciga za motocross i enduro.",
     "image_folder": "just1-offroad-kacige",
     "brand": "just1",
     "is_new": false,
@@ -135,13 +135,15 @@
       "/images/oprema/just1-offroad-kacige/just1-j18-f-hexa-green-helmet.jpg"
     ],
     "specs": {
-      "Namjena": "motocross / enduro",
-      "Dostupnost": "pošaljite upit s veličinom i bojom"
+      "Školjka": "kompozitna vlakna",
+      "Homologacija": "ECE 22.06",
+      "Zatvaranje": "dvostruki D-prsten",
+      "Namjena": "motocross / enduro"
     }
   },
   {
     "id": 23,
-    "name": "100% motocross naočale",
+    "name": "100% naočale — kolekcija",
     "category": "Oprema",
     "subcategory": "Naočale",
     "price": "Cijena na upit",
@@ -171,7 +173,7 @@
   },
   {
     "id": 24,
-    "name": "Progrip motocross naočale",
+    "name": "Progrip naočale — kolekcija",
     "category": "Oprema",
     "subcategory": "Naočale",
     "price": "Cijena na upit",
@@ -200,7 +202,7 @@
   },
   {
     "id": 25,
-    "name": "UFO motocross naočale",
+    "name": "UFO naočale — kolekcija",
     "category": "Oprema",
     "subcategory": "Naočale",
     "price": "Cijena na upit",
@@ -267,8 +269,7 @@
     "id": 16,
     "name": "Skyline rukavice",
     "category": "Oprema",
-    "subcategory": "Dresovi",
-    "skupina": "Rukavice",
+    "subcategory": "Rukavice",
     "price": "Cijena na upit",
     "akcijska_cijena": "",
     "description": "Lagane rukavice bez šavova na vrhovima prstiju, za maksimalan osjećaj na ručkama.",
@@ -287,8 +288,7 @@
     "id": 17,
     "name": "Ninja neoprenske rukavice",
     "category": "Oprema",
-    "subcategory": "Dresovi",
-    "skupina": "Rukavice",
+    "subcategory": "Rukavice",
     "price": "Cijena na upit",
     "akcijska_cijena": "",
     "description": "Rukavice za hladnije dane — izrađene u potpunosti od neoprena koji zadržava toplinu.",
@@ -304,7 +304,7 @@
   },
   {
     "id": 26,
-    "name": "Alpinestars dresovi i hlače",
+    "name": "Alpinestars kompleti — kolekcija 2026",
     "category": "Oprema",
     "subcategory": "Dresovi",
     "skupina": "Dresovi",
@@ -324,75 +324,6 @@
       "/images/oprema/alpinestars-dresovi-i-hlace/alpdres9.webp",
       "/images/oprema/alpinestars-dresovi-i-hlace/alpdres10.webp"
     ],
-    "specs": {
-      "Namjena": "motocross / enduro",
-      "Dostupnost": "pošaljite upit s veličinom i bojom"
-    }
-  },
-  {
-    "id": 27,
-    "name": "THOR dresovi i hlače",
-    "category": "Oprema",
-    "subcategory": "Dresovi",
-    "skupina": "Dresovi",
-    "price": "Cijena na upit",
-    "akcijska_cijena": "",
-    "description": "Motocross kompleti dres + hlače iz aktualnih kolekcija. Veličine i boje na upit.",
-    "image_folder": "thor-dresovi-i-hlace",
-    "brand": "thor",
-    "is_new": false,
-    "images": [],
-    "specs": {
-      "Namjena": "motocross / enduro",
-      "Dostupnost": "pošaljite upit s veličinom i bojom"
-    }
-  },
-  {
-    "id": 28,
-    "name": "UFO motocross čizme",
-    "category": "Oprema",
-    "subcategory": "Čizme",
-    "price": "Cijena na upit",
-    "akcijska_cijena": "",
-    "description": "Čizme za motocross i enduro sa zaštitom gležnja i potkoljenice. Modeli i veličine na upit.",
-    "image_folder": "ufo-motocross-cizme",
-    "brand": "ufo",
-    "is_new": false,
-    "images": [],
-    "specs": {
-      "Namjena": "motocross / enduro",
-      "Dostupnost": "pošaljite upit s veličinom i bojom"
-    }
-  },
-  {
-    "id": 29,
-    "name": "Alpinestars motocross čizme",
-    "category": "Oprema",
-    "subcategory": "Čizme",
-    "price": "Cijena na upit",
-    "akcijska_cijena": "",
-    "description": "Čizme za motocross i enduro sa zaštitom gležnja i potkoljenice. Modeli i veličine na upit.",
-    "image_folder": "alpinestars-motocross-cizme",
-    "brand": "alpinestars",
-    "is_new": false,
-    "images": [],
-    "specs": {
-      "Namjena": "motocross / enduro",
-      "Dostupnost": "pošaljite upit s veličinom i bojom"
-    }
-  },
-  {
-    "id": 30,
-    "name": "THOR motocross čizme",
-    "category": "Oprema",
-    "subcategory": "Čizme",
-    "price": "Cijena na upit",
-    "akcijska_cijena": "",
-    "description": "Čizme za motocross i enduro sa zaštitom gležnja i potkoljenice. Modeli i veličine na upit.",
-    "image_folder": "thor-motocross-cizme",
-    "brand": "thor",
-    "is_new": false,
-    "images": [],
     "specs": {
       "Namjena": "motocross / enduro",
       "Dostupnost": "pošaljite upit s veličinom i bojom"
@@ -434,78 +365,6 @@
       "Veličina": "jedna veličina (odrasli)",
       "Kompatibilnost": "kruti štitnik vrata",
       "Zatvaranje": "remeni s brzim kopčanjem"
-    }
-  },
-  {
-    "id": 31,
-    "name": "Alpinestars štitnici prsa",
-    "category": "Oprema",
-    "subcategory": "Zaštitna oprema",
-    "skupina": "Štitnici prsa",
-    "price": "Cijena na upit",
-    "akcijska_cijena": "",
-    "description": "Štitnici prsa i leđa za motocross i enduro, kompatibilni s ortozama vrata. Modeli na upit.",
-    "image_folder": "alpinestars-stitnici-prsa",
-    "brand": "alpinestars",
-    "is_new": false,
-    "images": [],
-    "specs": {
-      "Namjena": "motocross / enduro",
-      "Dostupnost": "pošaljite upit s veličinom i bojom"
-    }
-  },
-  {
-    "id": 32,
-    "name": "THOR štitnici prsa",
-    "category": "Oprema",
-    "subcategory": "Zaštitna oprema",
-    "skupina": "Štitnici prsa",
-    "price": "Cijena na upit",
-    "akcijska_cijena": "",
-    "description": "Štitnici prsa i leđa za motocross i enduro. Modeli i veličine na upit.",
-    "image_folder": "thor-stitnici-prsa",
-    "brand": "thor",
-    "is_new": false,
-    "images": [],
-    "specs": {
-      "Namjena": "motocross / enduro",
-      "Dostupnost": "pošaljite upit s veličinom i bojom"
-    }
-  },
-  {
-    "id": 33,
-    "name": "Alpinestars štitnici koljena",
-    "category": "Oprema",
-    "subcategory": "Zaštitna oprema",
-    "skupina": "Štitnici koljena",
-    "price": "Cijena na upit",
-    "akcijska_cijena": "",
-    "description": "Štitnici koljena i potkoljenice za offroad vožnju. Modeli i veličine na upit.",
-    "image_folder": "alpinestars-stitnici-koljena",
-    "brand": "alpinestars",
-    "is_new": false,
-    "images": [],
-    "specs": {
-      "Namjena": "motocross / enduro",
-      "Dostupnost": "pošaljite upit s veličinom i bojom"
-    }
-  },
-  {
-    "id": 34,
-    "name": "EVS štitnici koljena i ortoze",
-    "category": "Oprema",
-    "subcategory": "Zaštitna oprema",
-    "skupina": "Štitnici koljena",
-    "price": "Cijena na upit",
-    "akcijska_cijena": "",
-    "description": "Štitnici koljena i ortoze koljena za motocross. Modeli i veličine na upit.",
-    "image_folder": "evs-stitnici-koljena-i-ortoze",
-    "brand": "evs",
-    "is_new": false,
-    "images": [],
-    "specs": {
-      "Namjena": "motocross / enduro",
-      "Dostupnost": "pošaljite upit s veličinom i bojom"
     }
   },
   {
@@ -2161,6 +2020,918 @@
     "specs": {
       "Kompatibilnost": "Cestovni i offroad motocikli svih marki — prema modelu i godištu",
       "Dostupnost": "pošaljite upit s modelom i godištem motora"
+    }
+  },
+  {
+    "id": 98,
+    "name": "Aviator Ace 2",
+    "category": "Oprema",
+    "subcategory": "Kacige",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Najlakša Airohova offroad kaciga, s karbonskom ljuskom i pripremom za Airoh komunikacijske uređaje.",
+    "image_folder": "airoh-aviator-ace-2",
+    "brand": "airoh",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Školjka": "Composite Carbon / Full Carbon 6K",
+      "Homologacija": "ECE 22.06",
+      "Sigurnost": "ASN (Airoh Sliding Net), brzo skidanje jastučića",
+      "Komunikacija": "priprema za Airoh AWC2 / AWC4",
+      "Zatvaranje": "dvostruki D-prsten"
+    }
+  },
+  {
+    "id": 99,
+    "name": "Echus",
+    "category": "Oprema",
+    "subcategory": "Kacige",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Offroad kaciga s ljuskom od HPF stakloplastike, dvije veličine ljuske i dvostruka gustoća EPS-a. Široko vidno polje za većinu naočala.",
+    "image_folder": "ufo-echus",
+    "brand": "ufo",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Školjka": "HPF (High Performance Fiberglass)",
+      "Veličine ljuske": "2",
+      "Masa": "oko 1300 g ± 50 g",
+      "Homologacija": "ECE 22.06",
+      "Veličine": "XS–XXL",
+      "Kompatibilnost": "svi štitnici vrata (neck brace)"
+    }
+  },
+  {
+    "id": 100,
+    "name": "Intrepid",
+    "category": "Oprema",
+    "subcategory": "Kacige",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Motocross kaciga UFO za rekreativnu vožnju i trening.",
+    "image_folder": "ufo-intrepid",
+    "brand": "ufo",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Namjena": "motocross / enduro",
+      "Homologacija": "ECE 22.06"
+    }
+  },
+  {
+    "id": 101,
+    "name": "Aries",
+    "category": "Oprema",
+    "subcategory": "Kacige",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Enduro / adventure kaciga s integriranim sunčanim vizirom i skidljivim štitnikom.",
+    "image_folder": "ufo-aries",
+    "brand": "ufo",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Školjka": "HPF stakloplastika",
+      "Veličine ljuske": "2",
+      "Masa": "oko 1650 g ± 50 g",
+      "Homologacija": "ECE 22.06",
+      "Oprema": "unutarnji sunčani vizir, skidljivi štitnik, priprema za komunikaciju"
+    }
+  },
+  {
+    "id": 102,
+    "name": "J22",
+    "category": "Oprema",
+    "subcategory": "Kacige",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Najnaprednija JUST1 motocross kaciga, sa sustavom sekvencijalne gustoće (S.D.C.) i ventiliranim štitnikom brade.",
+    "image_folder": "just1-j22",
+    "brand": "just1",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Školjka": "karbon / kompozit (ovisno o izvedbi)",
+      "Sigurnost": "S.D.C. sekvencijalna gustoća EPS-a",
+      "Namjena": "motocross"
+    }
+  },
+  {
+    "id": 103,
+    "name": "J12",
+    "category": "Oprema",
+    "subcategory": "Kacige",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Lagana motocross kaciga JUST1 s ljuskom od karbonskih vlakana.",
+    "image_folder": "just1-j12",
+    "brand": "just1",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Školjka": "karbonska vlakna",
+      "Masa": "oko 1100 g ± 50 g",
+      "Zatvaranje": "dvostruki D-prsten",
+      "Namjena": "motocross"
+    }
+  },
+  {
+    "id": 104,
+    "name": "J39",
+    "category": "Oprema",
+    "subcategory": "Kacige",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Pristupačna motocross kaciga JUST1 s termoplastičnom ljuskom i sustavom za brzo skidanje jastučića.",
+    "image_folder": "just1-j39",
+    "brand": "just1",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Školjka": "termoplastika",
+      "Sigurnost": "J.1.E.R. brzo skidanje jastučića",
+      "Namjena": "motocross / enduro"
+    }
+  },
+  {
+    "id": 105,
+    "name": "Armega",
+    "category": "Oprema",
+    "subcategory": "Naočale",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Vrhunske 100% motocross naočale s ULTRA HD staklom.",
+    "image_folder": "100percent-armega",
+    "brand": "100percent",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Staklo": "ULTRA HD (HiPER izvedba po izboru)",
+      "Namjena": "motocross"
+    }
+  },
+  {
+    "id": 106,
+    "name": "Racecraft 2",
+    "category": "Oprema",
+    "subcategory": "Naočale",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Natjecateljske naočale s velikim vidnim poljem, sustavom za staklo s 9 pinova i skidljivim štitnikom nosa.",
+    "image_folder": "100percent-racecraft-2",
+    "brand": "100percent",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Staklo": "Lexan, anti-fog",
+      "Traka": "45 mm, silikonska",
+      "Pjena": "troslojna",
+      "Kompatibilnost stakla": "Racecraft 2 / Accuri 2 / Strata 2"
+    }
+  },
+  {
+    "id": 107,
+    "name": "Accuri 2",
+    "category": "Oprema",
+    "subcategory": "Naočale",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Svestrane 100% naočale srednjeg razreda, s troslojnom pjenom i širim vidnim poljem.",
+    "image_folder": "100percent-accuri-2",
+    "brand": "100percent",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Traka": "45 mm, silikonska",
+      "Pjena": "troslojna",
+      "Kompatibilnost stakla": "Racecraft 2 / Accuri 2 / Strata 2"
+    }
+  },
+  {
+    "id": 108,
+    "name": "Strata 2",
+    "category": "Oprema",
+    "subcategory": "Naočale",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Ulazni model 100% naočala, s istim izmjenjivim staklima kao Accuri 2 i Racecraft 2.",
+    "image_folder": "100percent-strata-2",
+    "brand": "100percent",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Staklo": "anti-fog",
+      "Kompatibilnost stakla": "Racecraft 2 / Accuri 2 / Strata 2"
+    }
+  },
+  {
+    "id": 109,
+    "name": "3200",
+    "category": "Oprema",
+    "subcategory": "Naočale",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Progrip naočale s fleksibilnim nosačima koji se prilagođavaju obliku kacige.",
+    "image_folder": "progrip-3200",
+    "brand": "progrip",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Staklo": "anti-fog, anti-scratch, UV zaštita",
+      "Homologacija": "CE-EN",
+      "Opcija": "roll-off sustav"
+    }
+  },
+  {
+    "id": 110,
+    "name": "3300",
+    "category": "Oprema",
+    "subcategory": "Naočale",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Progrip motocross naočale, dostupne i u roll-off izvedbi.",
+    "image_folder": "progrip-3300",
+    "brand": "progrip",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Staklo": "anti-fog, anti-scratch, UV zaštita",
+      "Homologacija": "CE-EN"
+    }
+  },
+  {
+    "id": 111,
+    "name": "3400",
+    "category": "Oprema",
+    "subcategory": "Naočale",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Progrip naočale za motocross i enduro koje koriste mnogi natjecatelji svjetskog prvenstva.",
+    "image_folder": "progrip-3400",
+    "brand": "progrip",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Staklo": "anti-fog, anti-scratch, UV zaštita",
+      "Homologacija": "CE-EN"
+    }
+  },
+  {
+    "id": 112,
+    "name": "3450 Light Sensitive",
+    "category": "Oprema",
+    "subcategory": "Naočale",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Progrip naočale sa samozatamnjujućim staklom.",
+    "image_folder": "progrip-3450",
+    "brand": "progrip",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Staklo": "samozatamnjujuće (light sensitive)",
+      "Homologacija": "CE-EN"
+    }
+  },
+  {
+    "id": 113,
+    "name": "Supertech dres i hlače",
+    "category": "Oprema",
+    "subcategory": "Dresovi",
+    "skupina": "Dresovi",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Alpinestarsova profesionalna linija — najlakši MX dres s mrežastom konstrukcijom, kompatibilan s Tech-Air MX sustavom.",
+    "image_folder": "alpinestars-supertech",
+    "brand": "alpinestars",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Namjena": "motocross / enduro",
+      "Kolekcija": "MX 2026",
+      "Veličine": "dres S–XXL, hlače 28–40"
+    }
+  },
+  {
+    "id": 114,
+    "name": "Techstar dres i hlače",
+    "category": "Oprema",
+    "subcategory": "Dresovi",
+    "skupina": "Dresovi",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Natjecateljska linija Alpinestars s atletskim krojem i dobrom ventilacijom.",
+    "image_folder": "alpinestars-techstar",
+    "brand": "alpinestars",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Namjena": "motocross / enduro",
+      "Kolekcija": "MX 2026",
+      "Veličine": "dres S–XXL, hlače 28–40"
+    }
+  },
+  {
+    "id": 115,
+    "name": "Fluid dres i hlače",
+    "category": "Oprema",
+    "subcategory": "Dresovi",
+    "skupina": "Dresovi",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Svestrana linija Alpinestars za redovitu vožnju — udobna i izdržljiva.",
+    "image_folder": "alpinestars-fluid",
+    "brand": "alpinestars",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Namjena": "motocross / enduro",
+      "Kolekcija": "MX 2026",
+      "Veličine": "dres S–XXL, hlače 28–40"
+    }
+  },
+  {
+    "id": 116,
+    "name": "Racer dres i hlače",
+    "category": "Oprema",
+    "subcategory": "Dresovi",
+    "skupina": "Dresovi",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Pristupačna linija Alpinestars za rekreativce i početnike.",
+    "image_folder": "alpinestars-racer",
+    "brand": "alpinestars",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Namjena": "motocross / enduro",
+      "Kolekcija": "MX 2026",
+      "Veličine": "dres S–XXL, hlače 28–40"
+    }
+  },
+  {
+    "id": 117,
+    "name": "Sportmode dres i hlače",
+    "category": "Oprema",
+    "subcategory": "Dresovi",
+    "skupina": "Dresovi",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "THOR-ova vrhunska natjecateljska linija.",
+    "image_folder": "thor-sportmode",
+    "brand": "thor",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Namjena": "motocross / enduro",
+      "Kolekcija": "MX 2026"
+    }
+  },
+  {
+    "id": 118,
+    "name": "Launchmode dres i hlače",
+    "category": "Oprema",
+    "subcategory": "Dresovi",
+    "skupina": "Dresovi",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Srednja linija THOR — lagana i prozračna, dostupna i u Vent izvedbi.",
+    "image_folder": "thor-launchmode",
+    "brand": "thor",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Namjena": "motocross / enduro",
+      "Kolekcija": "MX 2026"
+    }
+  },
+  {
+    "id": 119,
+    "name": "Ridemode dres i hlače",
+    "category": "Oprema",
+    "subcategory": "Dresovi",
+    "skupina": "Dresovi",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Nova pristupačna linija THOR za rekreativnu vožnju.",
+    "image_folder": "thor-ridemode",
+    "brand": "thor",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Namjena": "motocross / enduro",
+      "Kolekcija": "MX 2026"
+    }
+  },
+  {
+    "id": 120,
+    "name": "Supertech MX rukavice",
+    "category": "Oprema",
+    "subcategory": "Rukavice",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Alpinestarsove vrhunske MX rukavice — tanki dlan za izravan osjećaj volana.",
+    "image_folder": "alpinestars-supertech-rukavice",
+    "brand": "alpinestars",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Namjena": "motocross / enduro"
+    }
+  },
+  {
+    "id": 121,
+    "name": "Techstar rukavice",
+    "category": "Oprema",
+    "subcategory": "Rukavice",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Natjecateljske rukavice Alpinestars za motocross.",
+    "image_folder": "alpinestars-techstar-rukavice",
+    "brand": "alpinestars",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Namjena": "motocross / enduro"
+    }
+  },
+  {
+    "id": 122,
+    "name": "Radar rukavice",
+    "category": "Oprema",
+    "subcategory": "Rukavice",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Pristupačne Alpinestars rukavice za svakodnevnu offroad vožnju.",
+    "image_folder": "alpinestars-radar-rukavice",
+    "brand": "alpinestars",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Namjena": "motocross / enduro"
+    }
+  },
+  {
+    "id": 123,
+    "name": "Sportmode rukavice",
+    "category": "Oprema",
+    "subcategory": "Rukavice",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Vrhunske THOR MX rukavice.",
+    "image_folder": "thor-sportmode-rukavice",
+    "brand": "thor",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Namjena": "motocross / enduro"
+    }
+  },
+  {
+    "id": 124,
+    "name": "Launchmode rukavice",
+    "category": "Oprema",
+    "subcategory": "Rukavice",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Svestrane THOR rukavice srednjeg razreda.",
+    "image_folder": "thor-launchmode-rukavice",
+    "brand": "thor",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Namjena": "motocross / enduro"
+    }
+  },
+  {
+    "id": 125,
+    "name": "Ridemode rukavice",
+    "category": "Oprema",
+    "subcategory": "Rukavice",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Pristupačne THOR rukavice za rekreativce.",
+    "image_folder": "thor-ridemode-rukavice",
+    "brand": "thor",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Namjena": "motocross / enduro"
+    }
+  },
+  {
+    "id": 126,
+    "name": "Airmatic rukavice",
+    "category": "Oprema",
+    "subcategory": "Rukavice",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Lagane 100% rukavice s TPR ojačanjima i perforiranim dvoslojnim dlanom.",
+    "image_folder": "100percent-airmatic-rukavice",
+    "brand": "100percent",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Namjena": "motocross / enduro"
+    }
+  },
+  {
+    "id": 127,
+    "name": "Tech 10",
+    "category": "Oprema",
+    "subcategory": "Čizme",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Alpinestarsove vrhunske motocross čizme — referentni model za natjecatelje.",
+    "image_folder": "alpinestars-tech-10",
+    "brand": "alpinestars",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Namjena": "motocross / enduro",
+      "Izvedbe": "Tech 10, Tech 10 Supervented, Tech 10 Enduro"
+    }
+  },
+  {
+    "id": 128,
+    "name": "Tech 7",
+    "category": "Oprema",
+    "subcategory": "Čizme",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Popularne motocross čizme Alpinestars — odličan omjer zaštite i cijene.",
+    "image_folder": "alpinestars-tech-7",
+    "brand": "alpinestars",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Namjena": "motocross / enduro"
+    }
+  },
+  {
+    "id": 129,
+    "name": "Tech 7 Enduro",
+    "category": "Oprema",
+    "subcategory": "Čizme",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Enduro izvedba Tech 7 čizama, dostupna i s vodootpornom Drystar membranom.",
+    "image_folder": "alpinestars-tech-7-enduro",
+    "brand": "alpinestars",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Namjena": "motocross / enduro",
+      "Izvedbe": "Tech 7 Enduro, Tech 7 Enduro Drystar"
+    }
+  },
+  {
+    "id": 130,
+    "name": "Tech 5",
+    "category": "Oprema",
+    "subcategory": "Čizme",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Čizme srednjeg razreda Alpinestars za redovitu vožnju.",
+    "image_folder": "alpinestars-tech-5",
+    "brand": "alpinestars",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Namjena": "motocross / enduro"
+    }
+  },
+  {
+    "id": 131,
+    "name": "Tech 3",
+    "category": "Oprema",
+    "subcategory": "Čizme",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Ulazne Alpinestars offroad čizme, dostupne i u enduro / vodootpornoj izvedbi.",
+    "image_folder": "alpinestars-tech-3",
+    "brand": "alpinestars",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Namjena": "motocross / enduro",
+      "Izvedbe": "Tech 3, Tech 3 Enduro, Tech 3 Enduro Waterproof"
+    }
+  },
+  {
+    "id": 132,
+    "name": "Radial",
+    "category": "Oprema",
+    "subcategory": "Čizme",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Vrhunske THOR motocross čizme.",
+    "image_folder": "thor-radial",
+    "brand": "thor",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Namjena": "motocross / enduro"
+    }
+  },
+  {
+    "id": 133,
+    "name": "Blitz XR",
+    "category": "Oprema",
+    "subcategory": "Čizme",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Pristupačne THOR čizme, certificirane po EN 13634:2017. Dostupne i u Trail izvedbi.",
+    "image_folder": "thor-blitz-xr",
+    "brand": "thor",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Namjena": "motocross / enduro",
+      "Homologacija": "EN 13634:2017",
+      "Izvedbe": "Blitz XR, Blitz XR Trail"
+    }
+  },
+  {
+    "id": 134,
+    "name": "Xander",
+    "category": "Oprema",
+    "subcategory": "Čizme",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "UFO čizme s dvostrukim zglobom gležnja i 4 mikrometrijske kopče.",
+    "image_folder": "ufo-xander",
+    "brand": "ufo",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Namjena": "motocross / enduro",
+      "Zaštita": "TPU umetci na potkoljenici, gležnju i mjenjaču",
+      "Kopče": "4"
+    }
+  },
+  {
+    "id": 135,
+    "name": "Obsidian",
+    "category": "Oprema",
+    "subcategory": "Čizme",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "UFO motocross čizme od kože i TPU-a — za amatere i natjecatelje.",
+    "image_folder": "ufo-obsidian",
+    "brand": "ufo",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Namjena": "motocross / enduro",
+      "Materijal": "koža + TPU"
+    }
+  },
+  {
+    "id": 136,
+    "name": "Elektron",
+    "category": "Oprema",
+    "subcategory": "Čizme",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Lagane UFO offroad čizme s ubrizganim i zavarenim PU donom.",
+    "image_folder": "ufo-elektron",
+    "brand": "ufo",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Namjena": "motocross / enduro",
+      "Đon": "ubrizgani PU"
+    }
+  },
+  {
+    "id": 137,
+    "name": "A-10 V2 štitnik prsa",
+    "category": "Oprema",
+    "subcategory": "Zaštitna oprema",
+    "skupina": "Štitnici prsa",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Potpuni štitnik prsa, leđa i ramena — CE razina 2, s podesivim i skidljivim ramenima.",
+    "image_folder": "alpinestars-a-10-v2",
+    "brand": "alpinestars",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Namjena": "motocross / enduro",
+      "Certifikat": "CE razina 2 (prsa, leđa, ramena)"
+    }
+  },
+  {
+    "id": 138,
+    "name": "Bionic Action V2 štitnik prsa",
+    "category": "Oprema",
+    "subcategory": "Zaštitna oprema",
+    "skupina": "Štitnici prsa",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Lagani MX štitnik prsa s A-Morph tehnologijom.",
+    "image_folder": "alpinestars-bionic-action-prsa",
+    "brand": "alpinestars",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Namjena": "motocross / enduro",
+      "Certifikat": "CE razina 1"
+    }
+  },
+  {
+    "id": 139,
+    "name": "A-1 Pro štitnik prsa",
+    "category": "Oprema",
+    "subcategory": "Zaštitna oprema",
+    "skupina": "Štitnici prsa",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Lagani roost guard štitnik za motocross.",
+    "image_folder": "alpinestars-a-1-pro",
+    "brand": "alpinestars",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Namjena": "motocross / enduro"
+    }
+  },
+  {
+    "id": 140,
+    "name": "Sentinel štitnik prsa",
+    "category": "Oprema",
+    "subcategory": "Zaštitna oprema",
+    "skupina": "Štitnici prsa",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "THOR štitnik prsa i leđa za sve vrste offroad vožnje.",
+    "image_folder": "thor-sentinel",
+    "brand": "thor",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Namjena": "motocross / enduro",
+      "Izvedbe": "Sentinel LTD, Sentinel Pro"
+    }
+  },
+  {
+    "id": 141,
+    "name": "Guardian štitnik prsa",
+    "category": "Oprema",
+    "subcategory": "Zaštitna oprema",
+    "skupina": "Štitnici prsa",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Pristupačni THOR štitnik prsa.",
+    "image_folder": "thor-guardian",
+    "brand": "thor",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Namjena": "motocross / enduro"
+    }
+  },
+  {
+    "id": 142,
+    "name": "Bionic Action štitnik koljena",
+    "category": "Oprema",
+    "subcategory": "Zaštitna oprema",
+    "skupina": "Štitnici koljena",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Lagani štitnik koljena i potkoljenice Alpinestars.",
+    "image_folder": "alpinestars-bionic-action-koljena",
+    "brand": "alpinestars",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Namjena": "motocross / enduro"
+    }
+  },
+  {
+    "id": 143,
+    "name": "SX-1 V2 štitnik koljena",
+    "category": "Oprema",
+    "subcategory": "Zaštitna oprema",
+    "skupina": "Štitnici koljena",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Štitnik koljena za nošenje ispod MX hlača.",
+    "image_folder": "alpinestars-sx-1-v2",
+    "brand": "alpinestars",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Namjena": "motocross / enduro"
+    }
+  },
+  {
+    "id": 144,
+    "name": "RK-7 Plasma ortoza koljena",
+    "category": "Oprema",
+    "subcategory": "Zaštitna oprema",
+    "skupina": "Štitnici koljena",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Ortoza (knee brace) koljena Alpinestars za zaštitu ligamenata.",
+    "image_folder": "alpinestars-rk-7-plasma",
+    "brand": "alpinestars",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Namjena": "motocross / enduro",
+      "Vrsta": "ortoza (par)"
+    }
+  },
+  {
+    "id": 145,
+    "name": "Axis Pro ortoza koljena",
+    "category": "Oprema",
+    "subcategory": "Zaštitna oprema",
+    "skupina": "Štitnici koljena",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "EVS ortoza s karbonskom gornjom manžetom i aluminijskim donjim okvirom; podesivo ograničenje hiperekstenzije 0–30°.",
+    "image_folder": "evs-axis-pro",
+    "brand": "evs",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Namjena": "motocross / enduro",
+      "Okvir": "karbon + aluminij",
+      "Hiperekstenzija": "podesivo 0–30°"
+    }
+  },
+  {
+    "id": 146,
+    "name": "Axis Sport ortoza koljena",
+    "category": "Oprema",
+    "subcategory": "Zaštitna oprema",
+    "skupina": "Štitnici koljena",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "EVS ortoza s Form-Fit okvirom od polimera — većina značajki Axis Pro modela.",
+    "image_folder": "evs-axis-sport",
+    "brand": "evs",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Namjena": "motocross / enduro",
+      "Okvir": "polimer (Form-Fit)"
+    }
+  },
+  {
+    "id": 147,
+    "name": "RS9 ortoza koljena",
+    "category": "Oprema",
+    "subcategory": "Zaštitna oprema",
+    "skupina": "Štitnici koljena",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Lagana EVS ortoza s injekcijski prešanim okvirom i šarkom koja prati pokret koljena.",
+    "image_folder": "evs-rs9",
+    "brand": "evs",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Namjena": "motocross / enduro"
+    }
+  },
+  {
+    "id": 148,
+    "name": "Bionic Plus štitnik laktova",
+    "category": "Oprema",
+    "subcategory": "Zaštitna oprema",
+    "skupina": "Štitnici laktova",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Štitnici laktova Alpinestars za enduro i motocross.",
+    "image_folder": "alpinestars-bionic-plus-laktovi",
+    "brand": "alpinestars",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Namjena": "motocross / enduro"
+    }
+  },
+  {
+    "id": 149,
+    "name": "Bionic Action V2 zaštitna jakna",
+    "category": "Oprema",
+    "subcategory": "Zaštitna oprema",
+    "skupina": "Zaštitne majice",
+    "price": "Cijena na upit",
+    "akcijska_cijena": "",
+    "description": "Zaštitna jakna s protektorima za prsa, leđa, ramena i laktove.",
+    "image_folder": "alpinestars-bionic-action-v2-jakna",
+    "brand": "alpinestars",
+    "is_new": false,
+    "images": [],
+    "specs": {
+      "Namjena": "motocross / enduro"
     }
   }
 ]
