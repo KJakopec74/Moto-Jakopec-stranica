@@ -119,7 +119,7 @@
       "name": "OEM (originalni dijelovi)",
       "logo": "",
       "website": "",
-      "active": true
+      "active": false
     },
     {
       "brand_id": "motul",
@@ -133,14 +133,14 @@
       "name": "Ipone",
       "logo": "/images/brendovi/ipone.png",
       "website": "ipone.com",
-      "active": true
+      "active": false
     },
     {
       "brand_id": "castrol",
       "name": "Castrol",
       "logo": "/images/brendovi/castrol.png",
       "website": "castrol.com",
-      "active": true
+      "active": false
     },
     {
       "brand_id": "valvoline",

@@ -942,42 +942,6 @@
     }
   },
   {
-    "id": 48,
-    "name": "Ipone motorna ulja",
-    "category": "Dijelovi",
-    "subcategory": "Motor",
-    "skupina": "Ulja",
-    "price": "Cijena na upit",
-    "akcijska_cijena": "",
-    "description": "Ulja za dvotaktne i četverotaktne motore, ulja mjenjača i maziva. Viskoznosti i pakiranja na upit.",
-    "image_folder": "ipone-motorna-ulja",
-    "brand": "ipone",
-    "is_new": false,
-    "images": [],
-    "specs": {
-      "Kompatibilnost": "Cestovni i offroad motocikli svih marki — prema modelu i godištu",
-      "Dostupnost": "pošaljite upit s motorom i željenom viskoznošću"
-    }
-  },
-  {
-    "id": 49,
-    "name": "Castrol motorna ulja",
-    "category": "Dijelovi",
-    "subcategory": "Motor",
-    "skupina": "Ulja",
-    "price": "Cijena na upit",
-    "akcijska_cijena": "",
-    "description": "Ulja za dvotaktne i četverotaktne motore, ulja mjenjača i maziva. Viskoznosti i pakiranja na upit.",
-    "image_folder": "castrol-motorna-ulja",
-    "brand": "castrol",
-    "is_new": false,
-    "images": [],
-    "specs": {
-      "Kompatibilnost": "Cestovni i offroad motocikli svih marki — prema modelu i godištu",
-      "Dostupnost": "pošaljite upit s motorom i željenom viskoznošću"
-    }
-  },
-  {
     "id": 50,
     "name": "Valvoline motorna ulja",
     "category": "Dijelovi",
@@ -996,24 +960,6 @@
     "specs": {
       "Kompatibilnost": "Cestovni i offroad motocikli svih marki — prema modelu i godištu",
       "Dostupnost": "pošaljite upit s motorom i željenom viskoznošću"
-    }
-  },
-  {
-    "id": 51,
-    "name": "Originalni (OEM) ventili",
-    "category": "Dijelovi",
-    "subcategory": "Motor",
-    "skupina": "Ventili",
-    "price": "Cijena na upit",
-    "akcijska_cijena": "",
-    "description": "Originalni ventili proizvođača motocikla.",
-    "image_folder": "oem-originalni-oem-ventili",
-    "brand": "oem",
-    "is_new": false,
-    "images": [],
-    "specs": {
-      "Kompatibilnost": "Cestovni i offroad motocikli svih marki — prema modelu i godištu",
-      "Dostupnost": "pošaljite upit s modelom i godištem motora"
     }
   },
   {
