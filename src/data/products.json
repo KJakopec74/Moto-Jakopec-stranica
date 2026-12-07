@@ -238,7 +238,12 @@
     "image_folder": "ufo-skyline-dres",
     "brand": "ufo",
     "is_new": false,
-    "images": [],
+    "images": [
+      "/images/oprema/ufo-skyline-dres/IMG_01.jpg",
+      "/images/oprema/ufo-skyline-dres/IMG_02.jpg",
+      "/images/oprema/ufo-skyline-dres/IMG_03.jpg",
+      "/images/oprema/ufo-skyline-dres/IMG_04.jpg"
+    ],
     "specs": {
       "Materijal": "100 % poliester",
       "Kroj": "rastezljiv (stretch fit)",
@@ -276,7 +281,16 @@
     "image_folder": "ufo-skyline-rukavice",
     "brand": "ufo",
     "is_new": false,
-    "images": [],
+    "images": [
+      "/images/oprema/ufo-skyline-rukavice/IMG_01.jpg",
+      "/images/oprema/ufo-skyline-rukavice/IMG_02.jpg",
+      "/images/oprema/ufo-skyline-rukavice/IMG_03.jpg",
+      "/images/oprema/ufo-skyline-rukavice/IMG_04.jpg",
+      "/images/oprema/ufo-skyline-rukavice/IMG_05.jpg",
+      "/images/oprema/ufo-skyline-rukavice/IMG_06.jpg",
+      "/images/oprema/ufo-skyline-rukavice/IMG_07.jpg",
+      "/images/oprema/ufo-skyline-rukavice/IMG_08.jpg"
+    ],
     "specs": {
       "Dlan": "Cinco AX, perforiran",
       "Gornji dio": "elastan, prozračan",
@@ -341,7 +355,11 @@
     "image_folder": "ufo-x-concept-stitnik-prsa",
     "brand": "ufo",
     "is_new": false,
-    "images": [],
+    "images": [
+      "/images/oprema/ufo-x-concept-stitnik-prsa/IMG_01.jpg",
+      "/images/oprema/ufo-x-concept-stitnik-prsa/IMG_02.jpg",
+      "/images/oprema/ufo-x-concept-stitnik-prsa/IMG_03.jpg"
+    ],
     "specs": {
       "Leđa": "CE-EN1621-2, razina 2",
       "Prsa": "CE-EN1621-3, razina 2",
@@ -379,7 +397,13 @@
     "image_folder": "ufo-stitnici-koljena",
     "brand": "ufo",
     "is_new": false,
-    "images": [],
+    "images": [
+      "/images/oprema/ufo-stitnici-koljena/IMG_01.jpg",
+      "/images/oprema/ufo-stitnici-koljena/IMG_02.jpg",
+      "/images/oprema/ufo-stitnici-koljena/IMG_03.jpg",
+      "/images/oprema/ufo-stitnici-koljena/IMG_04.jpg",
+      "/images/oprema/ufo-stitnici-koljena/IMG_05.jpg"
+    ],
     "specs": {
       "Namjena": "motocross / enduro",
       "Dostupnost": "pošaljite upit s veličinom i bojom"
@@ -415,7 +439,12 @@
     "image_folder": "ufo-stitnici-laktova",
     "brand": "ufo",
     "is_new": false,
-    "images": [],
+    "images": [
+      "/images/oprema/ufo-stitnici-laktova/IMG_01.jpg",
+      "/images/oprema/ufo-stitnici-laktova/IMG_02.jpg",
+      "/images/oprema/ufo-stitnici-laktova/IMG_03.jpg",
+      "/images/oprema/ufo-stitnici-laktova/IMG_04.jpg"
+    ],
     "specs": {
       "Namjena": "motocross / enduro",
       "Dostupnost": "pošaljite upit s veličinom i bojom"
@@ -451,7 +480,10 @@
     "image_folder": "ufo-ultralight-evo-wrap-zastitna-majica",
     "brand": "ufo",
     "is_new": false,
-    "images": [],
+    "images": [
+      "/images/oprema/ufo-ultralight-evo-wrap-zastitna-majica/IMG_01.jpg",
+      "/images/oprema/ufo-ultralight-evo-wrap-zastitna-majica/IMG_02.jpg"
+    ],
     "specs": {
       "Leđa": "CE-EN1621-2, razina 2",
       "Prsa": "CE-EN1621-3, razina 2",
