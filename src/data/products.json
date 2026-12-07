@@ -2101,61 +2101,6 @@
     }
   },
   {
-    "id": 102,
-    "name": "J22",
-    "category": "Oprema",
-    "subcategory": "Kacige",
-    "price": "Cijena na upit",
-    "akcijska_cijena": "",
-    "description": "Najnaprednija JUST1 motocross kaciga, sa sustavom sekvencijalne gustoće (S.D.C.) i ventiliranim štitnikom brade.",
-    "image_folder": "just1-j22",
-    "brand": "just1",
-    "is_new": false,
-    "images": [],
-    "specs": {
-      "Školjka": "karbon / kompozit (ovisno o izvedbi)",
-      "Sigurnost": "S.D.C. sekvencijalna gustoća EPS-a",
-      "Namjena": "motocross"
-    }
-  },
-  {
-    "id": 103,
-    "name": "J12",
-    "category": "Oprema",
-    "subcategory": "Kacige",
-    "price": "Cijena na upit",
-    "akcijska_cijena": "",
-    "description": "Lagana motocross kaciga JUST1 s ljuskom od karbonskih vlakana.",
-    "image_folder": "just1-j12",
-    "brand": "just1",
-    "is_new": false,
-    "images": [],
-    "specs": {
-      "Školjka": "karbonska vlakna",
-      "Masa": "oko 1100 g ± 50 g",
-      "Zatvaranje": "dvostruki D-prsten",
-      "Namjena": "motocross"
-    }
-  },
-  {
-    "id": 104,
-    "name": "J39",
-    "category": "Oprema",
-    "subcategory": "Kacige",
-    "price": "Cijena na upit",
-    "akcijska_cijena": "",
-    "description": "Pristupačna motocross kaciga JUST1 s termoplastičnom ljuskom i sustavom za brzo skidanje jastučića.",
-    "image_folder": "just1-j39",
-    "brand": "just1",
-    "is_new": false,
-    "images": [],
-    "specs": {
-      "Školjka": "termoplastika",
-      "Sigurnost": "J.1.E.R. brzo skidanje jastučića",
-      "Namjena": "motocross / enduro"
-    }
-  },
-  {
     "id": 105,
     "name": "Armega",
     "category": "Oprema",
