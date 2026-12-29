@@ -503,7 +503,7 @@
       }
     ],
     "specs": {
-      "Oznaka modela": "EX500JTFAN",
+      "Oznaka modela": "EX500JVFAN",
       "Boje": "Lime Green / Ebony; Metallic Matte Graphenesteel Gray / Metallic Spark Black",
       "Tip motora": "Tekućinom hlađen, 4-taktni redni dvocilindrični",
       "Radni obujam": "451 cm³",
@@ -974,7 +974,7 @@
       }
     ],
     "specs": {
-      "Oznaka modela": "ZX1100JTFAN",
+      "Oznaka modela": "ZX1100JVFAN",
       "Boje": "Plasma Lime Green / Metallic Diablo Black; Pearl Stardust White / Metallic Diablo Black",
       "Tip motora": "Tekućinom hlađen, 4-taktni redni četverocilindrični",
       "Radni obujam": "1.099 cm³",
@@ -993,7 +993,7 @@
       "Prednja guma": "120/70ZR17M/C (58W)",
       "Stražnja guma": "190/50ZR17M/C (73W)",
       "Prednji ovjes": "Obrnute vilice 41 mm, bezstupanjsko prigušenje kompresije i prigušenje povrata, podešavanje predopterećenja",
-      "Stražnji ovjes": "Horizontalni Back-Link, OEHLINS S46 plinski amortizer, bezstupanjsko prigušenje povrata, jednostavno podešavanje predopterećenja",
+      "Stražnji ovjes": "Horizontalni Back-Link, OEHLINS S46 plinski amortizer, bezstupanjsko prigušenje povrata, daljinsko podešavanje predopterećenja",
       "Prednje kočnice": "Dva BREMBO poluplutajuća 300 mm diska, dvije radijalno montirane 4-klipne BREMBO M4.32 monoblock čeljusti, 4 kočione pločice",
       "Stražnje kočnice": "260 mm disk, jednoklipna čeljust",
       "D x Š x V": "2.100 x 805 x 1.190 / 1.225 mm (visoki položaj vjetrobrana)",
@@ -1098,7 +1098,7 @@
       }
     ],
     "specs": {
-      "Oznaka modela": "ZX1100HSFNN; HTFNN",
+      "Oznaka modela": "ZX1100HVFNN",
       "Boje": "Metallic Carbon Gray / Metallic Diablo Black",
       "Tip motora": "Tekućinom hlađen, 4-taktni redni četverocilindrični",
       "Radni obujam": "1.099 cm³",
@@ -1117,7 +1117,7 @@
       "Prednja guma": "120/70ZR17M/C (58W)",
       "Stražnja guma": "190/50ZR17M/C (73W)",
       "Prednji ovjes": "Obrnute vilice 41 mm, bezstupanjsko prigušenje kompresije i prigušenje povrata, podešavanje predopterećenja",
-      "Stražnji ovjes": "Horizontalni Back-Link amortizer, bezstupanjsko prigušenje povrata, jednostavno podešavanje predopterećenja",
+      "Stražnji ovjes": "Horizontalni Back-Link amortizer, bezstupanjsko prigušenje povrata, daljinsko podešavanje predopterećenja",
       "Prednje kočnice": "Dva poluplutajuća 300 mm diska, dvije radijalno montirane 4-klipne monoblock čeljusti, 4 kočione pločice",
       "Stražnje kočnice": "260 mm disk, jednoklipna čeljust",
       "D x Š x V": "2.100 x 805 x 1.190 / 1.225 mm (visoki položaj vjetrobrana)",
@@ -3066,7 +3066,7 @@
       }
     ],
     "specs": {
-      "Oznaka modela": "KLZ1100CTFNN",
+      "Oznaka modela": "KLZ1100CVFNN",
       "Boje": "Plasma Lime Green / Metallic Diablo Black; Metallic Deep Blue / Metallic Carbon Gray",
       "Tip motora": "Tekućinom hlađen, 4-taktni redni četverocilindrični",
       "Radni obujam": "1.099 cm³",
@@ -3168,7 +3168,7 @@
       }
     ],
     "specs": {
-      "Oznaka modela": "KLZ1100BTFNN",
+      "Oznaka modela": "KLZ1100BVFNN",
       "Boje": "Metallic Carbon Gray / Metallic Diablo Black",
       "Tip motora": "Tekućinom hlađen, 4-taktni redni četverocilindrični",
       "Radni obujam": "1.099 cm³",
@@ -3277,7 +3277,7 @@
       }
     ],
     "specs": {
-      "Oznaka modela": "KLZ1000ASFNN; ATFNN",
+      "Oznaka modela": "KLZ1100AVFNN",
       "Boje": "Metallic Matte Graphenesteel Gray / Metallic Diablo Black",
       "Tip motora": "Tekućinom hlađen, 4-taktni redni četverocilindrični",
       "Radni obujam": "1.099 cm³",
