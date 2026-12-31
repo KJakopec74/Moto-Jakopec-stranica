@@ -404,6 +404,7 @@
       }
     ],
     "specs": {
+      "Oznaka modela": "EX650VVFNN",
       "Boje": "Lime Green; Metallic Matte Graphenesteel Gray / Metallic Spark Black; Metallic Flat Spark Black / Metallic Carbon Gray",
       "Tip motora": "Tekućinom hlađen, 4-taktni redni dvocilindrični",
       "Radni obujam": "649 cm³",
@@ -2376,7 +2377,7 @@
       "/images/vozila/31-z-900rs-se/img_03.jpg"
     ],
     "specs": {
-      "Oznaka modela": "ZR900KSFAN",
+      "Oznaka modela": "ZR902BVFNN",
       "Boje": "Metallic Spark Black",
       "Tip motora": "Tekućinom hlađen, 4-taktni redni četverocilindrični",
       "Radni obujam": "948 cm³",
@@ -2429,7 +2430,7 @@
       "/images/vozila/32-z-650rs/img_04.jpg"
     ],
     "specs": {
-      "Oznaka modela": "ER65WTFNN",
+      "Oznaka modela": "ER650RVFBN",
       "Boje": "Metallic Ocean Blue / Bead Bright Silver; Ebony / Bead Bright Silver",
       "Tip motora": "Tekućinom hlađen, 4-taktni redni dvocilindrični",
       "Radni obujam": "649 cm³",
@@ -2614,6 +2615,7 @@
       "/images/vozila/87-z-900rs/z900rs-03.png"
     ],
     "specs": {
+      "Oznaka modela": "ZR902AVFBN",
       "Boje": "Candytone Greenish Blue",
       "Tip motora": "Tekućinom hlađen, 4-taktni redni četverocilindrični",
       "Radni obujam": "948 cm³",
@@ -2662,6 +2664,7 @@
       "/images/vozila/88-z-900rs-black-ball-edition/z900rs-BB-03.png"
     ],
     "specs": {
+      "Oznaka modela": "ZR902AVFCN",
       "Boje": "Ebony",
       "Tip motora": "Tekućinom hlađen, 4-taktni redni četverocilindrični",
       "Radni obujam": "948 cm³",
@@ -2710,6 +2713,7 @@
       "/images/vozila/89-z-650rs-black-ball-edition/z650rs-BB-03.png"
     ],
     "specs": {
+      "Oznaka modela": "ER650RVFCN",
       "Boje": "Ebony / Metallic Spark Black",
       "Tip motora": "Tekućinom hlađen, 4-taktni redni dvocilindrični",
       "Radni obujam": "649 cm³",
@@ -2798,6 +2802,7 @@
       }
     ],
     "specs": {
+      "Oznaka modela": "EN650MVFNN",
       "Boje": "Metallic Carbon Gray / Metallic Bluish Green; Metallic Spark Black",
       "Tip motora": "Tekućinom hlađen, 4-taktni redni dvocilindrični",
       "Radni obujam": "649 cm³",
@@ -2829,8 +2834,7 @@
       "Emisija CO2": "104 g/km, 102 g/km (35 kW)",
       "Emisijski razred (EU)": "Euro 5/Euro 5+",
       "Tehnologije": "ABS, pokazivač ekonomične vožnje, pokazivač stupnja prijenosa",
-      "A2 izvedba": "Za A2 dozvolu: komplet za smanjenje snage na 35 kW kod ovlaštenog Kawasaki zastupnika",
-      "Naziv modela": "EN650MVFNN"
+      "A2 izvedba": "Za A2 dozvolu: komplet za smanjenje snage na 35 kW kod ovlaštenog Kawasaki zastupnika"
     }
   },
   {
@@ -2870,6 +2874,7 @@
       "/images/vozila/37-eliminator-500-se/img_24.jpg"
     ],
     "specs": {
+      "Oznaka modela": "EL450BVFNN",
       "Boje": "Metallic Matte Graphenesteel Gray / Flat Ebony; Candy Emerald Green",
       "Tip motora": "Tekućinom hlađen, 4-taktni redni dvocilindrični",
       "Radni obujam": "451 cm³",
@@ -2902,7 +2907,6 @@
       "Emisijski razred (EU)": "Euro 5+",
       "Tehnologije": "Digitalni LCD instrumenti, ABS, pokazivač ekonomične vožnje, pokazivač stupnja prijenosa, KSC povezivost s pametnim telefonom, USB utičnica",
       "Paket Performance": "Ispušni sustav Euro 5+, Cafe zatamnjeni vjetrobran s fiksnim nosačem, zaštita spremnika goriva, zaštita motora",
-      "Naziv modela": "EL450BVFNN",
       "Paket Light Tourer": "Kožne torbe 2 x 19,5 l s fiksnim nosačem, Cafe zatamnjeni vjetrobran s fiksnim nosačima, zaštita spremnika goriva, zaštita motora"
     }
   },
@@ -2959,6 +2963,7 @@
       }
     ],
     "specs": {
+      "Oznaka modela": "EL450AVFNN",
       "Boje": "Metallic Imperial Red / Ebony; Ebony",
       "Tip motora": "Tekućinom hlađen, 4-taktni redni dvocilindrični",
       "Radni obujam": "451 cm³",
@@ -2989,8 +2994,7 @@
       "Potrošnja goriva": "3,8 l/100km",
       "Emisija CO2": "89 g/km",
       "Emisijski razred (EU)": "Euro 5+",
-      "Tehnologije": "ABS, pokazivač ekonomične vožnje, pokazivač stupnja prijenosa, digitalni LCD instrumenti, KSC povezivost s pametnim telefonom",
-      "Naziv modela": "EL450AVFNN"
+      "Tehnologije": "ABS, pokazivač ekonomične vožnje, pokazivač stupnja prijenosa, digitalni LCD instrumenti, KSC povezivost s pametnim telefonom"
     }
   },
   {
@@ -3398,7 +3402,7 @@
       }
     ],
     "specs": {
-      "Oznaka modela": "KLE650JSFNN, JSFAN; JTFNN",
+      "Oznaka modela": "KLE650JVFNN",
       "Boje": "Candy Lime Green / Metallic Spark Black; Metallic Carbon Gray / Metallic Spark Black",
       "Tip motora": "Tekućinom hlađen, 4-taktni redni dvocilindrični",
       "Radni obujam": "649 cm³",
@@ -3417,7 +3421,7 @@
       "Prednja guma": "120/70ZR17M/C (58W)",
       "Stražnja guma": "160/60ZR17M/C (69W)",
       "Prednji ovjes": "Obrnute SFF vilice 41 mm s 3-stupanjski podesivim prigušenjem povrata (desna noga) i 20-stupanjski podesivim posedom (lijeva noga)",
-      "Stražnji ovjes": "Bočno postavljen plinski amortizer, jednostavno podešavanje predopterećenja u 24 stupnja",
+      "Stražnji ovjes": "Bočno postavljen plinski amortizer, daljinsko podešavanje predopterećenja",
       "Prednje kočnice": "Dva poluplutajuća 300 mm valovita diska, dvije dvoklipne čeljusti",
       "Stražnje kočnice": "250 mm valoviti disk, jednoklipna čeljust",
       "D x Š x V": "2.165 mm x 840 mm x 1.360 mm / 1.420 mm (visoki položaj vjetrobrana)",
@@ -4617,6 +4621,7 @@
       "/images/vozila/53-kx-85l/img_03.jpg"
     ],
     "specs": {
+      "Oznaka modela": "KX85FVFNN",
       "Boje": "Lime Green",
       "Tip motora": "Tekućinom hlađen, 2-taktni jednocilindrični s KIPS-om (integrirani ispušni ventili)",
       "Radni obujam": "84 cm³",
@@ -4642,8 +4647,7 @@
       "Udaljenost od tla": "330 mm",
       "Visina sjedala": "865 mm",
       "Masa spremna za vožnju": "78,2 kg",
-      "Spremnik goriva": "5 litara",
-      "Naziv modela": "KX85TFNN"
+      "Spremnik goriva": "5 litara"
     }
   },
   {
