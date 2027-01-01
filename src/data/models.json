@@ -724,6 +724,7 @@
       "/images/vozila/83-ninja-h2/h23.png"
     ],
     "specs": {
+      "Oznaka modela": "ZX1002WVFNN",
       "Boje": "Mirror Coated Spark Black",
       "Tip motora": "Tekućinom hlađen, 4-taktni redni četverocilindrični s kompresorom",
       "Radni obujam": "998 cm³",
@@ -776,6 +777,7 @@
       "/images/vozila/84-ninja-h2-carbon/h2c5.png"
     ],
     "specs": {
+      "Oznaka modela": "ZX1002XVFNN",
       "Boje": "Mirror Coated Spark Black",
       "Tip motora": "Tekućinom hlađen, 4-taktni redni četverocilindrični s kompresorom",
       "Radni obujam": "998 cm³",
@@ -2327,7 +2329,7 @@
       }
     ],
     "specs": {
-      "Oznaka modela": "BR125MTFNN, MTFAN,",
+      "Oznaka modela": "BR125MVFNN",
       "Boje": "Pearl Storm Gray / Ebony; Metallic Spark Black",
       "Tip motora": "Tekućinom hlađen, 4-taktni jednocilindrični",
       "Radni obujam": "125 cm³",
@@ -3520,7 +3522,7 @@
       }
     ],
     "specs": {
-      "Oznaka modela": "KLE500DTFAN",
+      "Oznaka modela": "KLE500DVFAN",
       "Boje": "Pearl Blizzard White, Pearl Storm Gray, Metallic Bluish Green",
       "Tip motora": "Tekućinom hlađen, 4-taktni redni dvocilindrični",
       "Radni obujam": "451 cm³",
@@ -3614,7 +3616,7 @@
       }
     ],
     "specs": {
-      "Oznaka modela": "KLE500CTFNN",
+      "Oznaka modela": "KLE500CVFNN",
       "Boje": "Metallic Carbon Gray / Ebony",
       "Tip motora": "Tekućinom hlađen, 4-taktni redni dvocilindrični",
       "Radni obujam": "451 cm³",
@@ -3679,7 +3681,8 @@
       }
     ],
     "specs": {
-      "Boje": "Metallic Spark Black, Pearl Robotic White",
+      "Oznaka modela": "KLZ900AVFNN",
+      "Boje": "Metallic Spark Black; Pearl Robotic White",
       "Tip motora": "Tekućinom hlađen, 4-taktni redni četverocilindrični",
       "Radni obujam": "948 cm³",
       "Provrt x hod": "73,4 x 56 mm",
@@ -3744,6 +3747,7 @@
       }
     ],
     "specs": {
+      "Oznaka modela": "KLZ900CVFNN",
       "Boje": "Plasma Lime Green / Metallic Spark Black; Firecracker Red / Metallic Carbon Gray",
       "Tip motora": "Tekućinom hlađen, 4-taktni redni četverocilindrični",
       "Radni obujam": "948 cm³",
@@ -3791,6 +3795,7 @@
       "/images/vozila/81-kle-650/kle650-3.png"
     ],
     "specs": {
+      "Oznaka modela": "KLE650LVFNN",
       "Boje": "Metallic Matte Graphenesteel Gray",
       "Tip motora": "Tekućinom hlađen, 4-taktni redni dvocilindrični",
       "Radni obujam": "649 cm³",
@@ -3847,7 +3852,8 @@
       "/images/vozila/82-kle-650-se/kle650se-9.png"
     ],
     "specs": {
-      "Boje": "Pearl Storm Gray, Pearl Blizzard White",
+      "Oznaka modela": "KLE650NVFAN",
+      "Boje": "Pearl Storm Gray; Pearl Blizzard White",
       "Tip motora": "Tekućinom hlađen, 4-taktni redni dvocilindrični",
       "Radni obujam": "649 cm³",
       "Provrt x hod": "83 x 60 mm",
@@ -3896,6 +3902,7 @@
       "/images/vozila/90-kle-500-se-smartride/KLE50_SE_SR_03.png"
     ],
     "specs": {
+      "Oznaka modela": "KLE500EVFAN",
       "Boje": "Pearl Blizzard White",
       "Tip motora": "Tekućinom hlađen, 4-taktni redni dvocilindrični",
       "Radni obujam": "451 cm³",
